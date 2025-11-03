@@ -1,4 +1,4 @@
-module github.com/slack-go/slack
+module github.com/nhsieh/slack-go
 
 go 1.22
 
